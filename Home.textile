@@ -20,7 +20,7 @@ then the eccentricity,
 
 From there it calculates the intersect angle and flight path angle. 
 
-**theta_int = acos(1/e (a (1 - e^2)/r_atmos - 1))**
+**theta intercept = acos(1/e (a (1 - e^2)/r_atmos - 1))**
 
 **gamma = atan(e sin(theta intercept)/(1 + e cos(theta intercept)))**
 
