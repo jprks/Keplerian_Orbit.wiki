@@ -21,7 +21,7 @@ e = (r_a - r_p)/(r_a + r_p)
 From there it calculates the intersect angle and flight path angle. 
 
 theta_int = acos(1/e*(a*(1 - e^2)/r_atmos - 1))
-gamma = atan(e*sin(theta_int)/(1 + e*cos(theta_int)))
+gamma = atan(e*sin(theta intercept)/(1 + e*cos(theta intercept)))
 
 It then finds the entry angle and the index that matches the desired value, found from the inputs. The angular momentum is calculated by using this equation,
 
@@ -44,7 +44,7 @@ These values are stored in a orbital velocity matrix and the magnitude is found 
 
 The entry velocity is calculated:
 
-entry velocity = sqrt((mu/h*e*sin(entry_intersect_angle))^2+(mu/h*(1 + e*cos(entry_intersect_angle)))^2)
+entry velocity = sqrt((mu/h*e*sin(entry intersect angle))^2+(mu/h*(1 + e*cos(entry intersect angle)))^2)
 
 Then the difference between the velocity at apoapsis and circular velocity is the necessary change in velocity to de-orbit the satellite to achieve the specified entry angle.
 
@@ -57,5 +57,3 @@ _The entry velocity is ________ m/s with an angle of 5 deg from the local horizo
 _The necessary change in velocity to de-orbit the satellite is ________ m/s._
 
 And a figure will plot the geometry of the keplerian orbit with the earth for visual reference.
-
-![](file:///C:/Users/jepar/Pictures/Keplerian_Orbit.png)
