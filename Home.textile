@@ -30,23 +30,23 @@ It then finds the entry angle and the index that matches the desired value, foun
 
 Then the geometry of the keplerian orbit is found using the following equation,
 
-**r = a*(1 - e^2)/(1 + e*cos(angle))**
+**r = a(1 - e^2)/(1 + e cos(angle))**
 
 The flight path is found,
 
-**flight path = atan(e*sin(angle)/(1 + e*cos(angle)))**
+**flight path = atan(e sin(angle)/(1 + e cos(angle)))**
 
 There are two components of the orbital velocity, the radial and perpendicular. They are found using these two equations;
 
-**v_r = mu/h*e*sin(angle)**
+**v_r = (mu/h) e sin(angle)**
 
-**v_p = mu/h*(1 + e*cos(angle))**
+**v_p = mu/h (1 + e cos(angle))**
 
 These values are stored in a orbital velocity matrix and the magnitude is found for each index. 
 
 The entry velocity is calculated:
 
-**entry velocity = sqrt((mu/h*e*sin(entry intersect angle))^2+(mu/h*(1 + e*cos(entry intersect angle)))^2)**
+**entry velocity = sqrt(((mu/h)e sin(entry intersect angle))^2+(mu/h (1 + e cos(entry intersect angle)))^2)**
 
 Then the difference between the velocity at apoapsis and circular velocity is the necessary change in velocity to de-orbit the satellite to achieve the specified entry angle.
 
