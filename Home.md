@@ -21,6 +21,7 @@ then the eccentricity,
 From there it calculates the intersect angle and flight path angle. 
 
 **theta_int = acos(1/e*(a*(1 - e^2)/r_atmos - 1))**
+
 **gamma = atan(e*sin(theta intercept)/(1 + e*cos(theta intercept)))**
 
 It then finds the entry angle and the index that matches the desired value, found from the inputs. The angular momentum is calculated by using this equation,
@@ -38,6 +39,7 @@ The flight path is found,
 There are two components of the orbital velocity, the radial and perpendicular. They are found using these two equations;
 
 **v_r = mu/h*e*sin(angle)**
+
 **v_p = mu/h*(1 + e*cos(angle))**
 
 These values are stored in a orbital velocity matrix and the magnitude is found for each index. 
